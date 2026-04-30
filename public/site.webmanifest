@@ -1,0 +1,22 @@
+{
+  "name": "Павел Шумков | Data Engineer & DevOps",
+  "short_name": "PS Portfolio",
+  "description": "Портфолио data-инженера. ETL, Big Data, Python, SQL, Airflow, Spark",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a1a1a",
+  "theme_color": "#1a1a1a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
